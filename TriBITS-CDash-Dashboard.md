@@ -2,11 +2,9 @@
 
 TriBITs is currently being tested using  at using the [GitHub Actions](https://github.com/TriBITSPub/TriBITS/actions) with test results submitted to the CDash site:
 
-* [testing.sandia.gov/cdash/](https://testing.sandia.gov/cdash/index.php?project=TriBITS&filtercount=0&showfilters=1) [[testing-dev](https://testing-dev.sandia.gov/cdash/index.php?project=TriBITS&filtercount=0&showfilters=1)]
-  * [current testing day](https://testing.sandia.gov/cdash/index.php?project=TriBITS&filtercount=0&showfilters=1) [[testing-dev](https://testing-dev.sandia.gov/cdash/index.php?project=TriBITS&filtercount=0&showfilters=1)]
-  * [builds over last 2 weeks](https://testing.sandia.gov/cdash/index.php?project=TriBITS&display=project&filtercount=1&showfilters=1&field1=buildstarttime&compare1=83&value1=2%20weeks%20ago) [[testing-dev](https://testing-dev.sandia.gov/cdash/index.php?project=TriBITS&display=project&filtercount=1&showfilters=1&field1=buildstarttime&compare1=83&value1=2%20weeks%20ago)]
-
-(NOTE: Above, all results are also submitted to the secondary site https://testing-dev.sandia.gov/cdash/ which is primarily used to test new CDash features as they are being developed.)
+* [my.cdash.org/](https://my.cdash.org/index.php?project=TriBITS&filtercount=0&showfilters=1)
+  * [current testing day](https://my.cdash.org/index.php?project=TriBITS&filtercount=0&showfilters=1)
+  * [builds over last 2 weeks](https://my.cdash.org/index.php?project=TriBITS&display=project&filtercount=1&showfilters=1&field1=buildstarttime&compare1=83&value1=2%20weeks%20ago)
 
 TriBITS is tested for a few different versions of CMake, compilers, Python, and other variations post to the following CDash groups:
 
@@ -30,7 +28,7 @@ Automated testing of TriBITS Pull Requests is currently performed using GitHub A
 
 ### Revision column on CDash build
 
-As shown above, each build on CDash includes a "Revision" field that gives the shortened Git SHA1 for the commit being tested.  In the case of a PR, this is the SHA1 for a merge commit merging the PR topic branch into the target branch (i.e. 'master').   If one clicks on that SHA1 on CDash it takes you to a CDash page like [this](https://testing.sandia.gov/cdash/viewUpdate.php?buildid=9707976) that gives the full SHA1 and is hyperlinked to the commits on GitHub.  Amazingly, GitHub stores these merge commits so they can be examined on GitHub.
+As shown above, each build on CDash includes a "Revision" field that gives the shortened Git SHA1 for the commit being tested.  In the case of a PR, this is the SHA1 for a merge commit merging the PR topic branch into the target branch (i.e. 'master').   If one clicks on that SHA1 on CDash it takes you to a CDash page like [this](https://my.cdash.org/viewUpdate.php?buildid=9707976) that gives the full SHA1 and is hyperlinked to the commits on GitHub.  Amazingly, GitHub stores these merge commits so they can be examined on GitHub.
 
 ### Links from CDash builds back to GitHub PR
 
@@ -50,7 +48,7 @@ On each passing GitHub Actions testing job, there is a "URL to results on CDash"
 
 ![Screenshot of the GitHub Actions Job "URL to results on CDash" hyperlink](https://user-images.githubusercontent.com/1959736/129061257-8aa7f806-cf4a-47a6-8d83-60fe0cb354a0.png)
 
-This [hyperlink](https://testing.sandia.gov/cdash/index.php?project=TriBITS&filtercount=3&showfilters=1&filtercombine=and&field1=site&compare1=61&value1=ubuntu-latest&field2=buildname&compare2=61&value2=pr-401_tribits_cmake-3.17.5_makefiles_python-2.7_g%2B%2B-8&field3=buildstamp&compare3=61&value3=20210810-1744-Pull%20Request) takes you to a CDash build view as shown below:
+This [hyperlink](https://my.cdash.org/index.php?project=TriBITS&filtercount=3&showfilters=1&filtercombine=and&field1=site&compare1=61&value1=ubuntu-latest&field2=buildname&compare2=61&value2=pr-401_tribits_cmake-3.17.5_makefiles_python-2.7_g%2B%2B-8&field3=buildstamp&compare3=61&value3=20210810-1744-Pull%20Request) takes you to a CDash build view as shown below:
 
 ![CDash results for build pr-401_tribits_cmake-3.17.5_makefiles_python-2.7_g++-8](https://user-images.githubusercontent.com/1959736/128960748-b9b7cc3c-5d94-4f46-95de-53909cb1ddff.png)
 
@@ -62,7 +60,7 @@ However, when there is a failure, the "URL to results on CDash" step is not run 
 
 ### Query of all builds for a given PR on CDash
 
-As shown above, the builds for any given PR `<pr-id>` (401 in this case) is given the build-name prefix `pr-<pr-id>_`.  This makes it easy to create a CDash query locating all of the configure, build, and test results associated with a PR using a [query URL like this for PR #401](https://testing.sandia.gov/cdash/index.php?project=TriBITS&filtercount=2&showfilters=1&filtercombine=and&field1=buildname&compare1=65&value1=pr-401_&field2=buildstarttime&compare2=84&value2=now) (just replace `401` in the `Build Name` field with the `<pr-id>` for the PR of interest).  This shows results like shown below.
+As shown above, the builds for any given PR `<pr-id>` (401 in this case) is given the build-name prefix `pr-<pr-id>_`.  This makes it easy to create a CDash query locating all of the configure, build, and test results associated with a PR using a [query URL like this for PR #401](https://my.cdash.org/index.php?project=TriBITS&filtercount=2&showfilters=1&filtercombine=and&field1=buildname&compare1=65&value1=pr-401_&field2=buildstarttime&compare2=84&value2=now) (just replace `401` in the `Build Name` field with the `<pr-id>` for the PR of interest).  This shows results like shown below.
 
 <details>
 
