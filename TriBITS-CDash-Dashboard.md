@@ -54,7 +54,13 @@ The first Link to this build's results on CDash ["Link to this build's results o
 
 However, when there is a failure, the "URL to results on CDash" step is not run but a hyperlink to the results on CDash is also provided at the end of the "Run configure, build, test and submit to CDash" step as shown below:
 
-![Screenshot of the GitHub Actions job "Run configure, build, test and submit to CDash" hyperlink for a failure](https://user-images.githubusercontent.com/1959736/129278812-343980b1-5f5e-43b4-a9d1-3ee21c6c506e.png)
+![Screenshot of the GitHub Actions job "Run configure, build, test and submit to CDash" hyperlinks at the bottom of the job step for a failure](https://user-images.githubusercontent.com/1959736/129278812-343980b1-5f5e-43b4-a9d1-3ee21c6c506e.png)
+
+By printing the URL to the results on CDash at end of this job step, it will be seen at the bottom.
+
+In addition, the URLs to results on CDash is also printed near the top of the output in the "Run configure, build, test and submit to CDash" job step to allow the user to watch those results as they show up on CDash as shown below:
+
+![Screenshot of the GitHub Actions job "Run configure, build, test and submit to CDash" hyperlinks at the top of the job step](https://github.com/user-attachments/assets/e8e3e616-3ede-44a1-bf55-c917bfdc4fa7)
 
 </details>
 
