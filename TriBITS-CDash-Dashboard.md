@@ -46,11 +46,11 @@ In addition, the GitHub Actions Jobs for a PR testing iteration provide hyperlin
 
 On each passing GitHub Actions testing job, there is a "URL to results on CDash" step that contains a link to the results on CDash as shown below:
 
-![Screenshot of the GitHub Actions Job "URL to results on CDash" hyperlink](https://user-images.githubusercontent.com/1959736/129061257-8aa7f806-cf4a-47a6-8d83-60fe0cb354a0.png)
+![Screenshot of the GitHub Actions Job "URL to results on CDash" hyperlink](https://github.com/user-attachments/assets/53336f43-d062-491c-b684-0afba3640d19)
 
-This [hyperlink](https://my.cdash.org/index.php?project=TriBITS&filtercount=3&showfilters=1&filtercombine=and&field1=site&compare1=61&value1=ubuntu-latest&field2=buildname&compare2=61&value2=pr-401_tribits_cmake-3.17.5_makefiles_python-2.7_g%2B%2B-8&field3=buildstamp&compare3=61&value3=20210810-1744-Pull%20Request) takes you to a CDash build view as shown below:
+The first Link to this build's results on CDash ["Link to this build's results on CDash"](https://my.cdash.org/index.php?project=TriBITS&filtercount=3&showfilters=1&filtercombine=and&field1=site&compare1=61&value1=ubuntu-latest&field2=buildname&compare2=61&value2=tribits_cmake-3.23.1_makefiles_python-3.8_g%2B%2B-9&field3=buildstamp&compare3=61&value3=20240827-0400-Nightly) takes you to a CDash build view as shown below:
 
-![CDash results for build pr-401_tribits_cmake-3.17.5_makefiles_python-2.7_g++-8](https://user-images.githubusercontent.com/1959736/128960748-b9b7cc3c-5d94-4f46-95de-53909cb1ddff.png)
+![CDash results for build tribits_cmake-3.23.1_makefiles_python-3.8_g++-9](https://github.com/user-attachments/assets/440f1662-f138-405c-b691-a74206c1a765)
 
 However, when there is a failure, the "URL to results on CDash" step is not run but a hyperlink to the results on CDash is also provided at the end of the "Run configure, build, test and submit to CDash" step as shown below:
 
