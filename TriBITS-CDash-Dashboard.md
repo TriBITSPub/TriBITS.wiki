@@ -18,9 +18,9 @@ For more details on the testing that is done, see the active [GitHub Actions dri
 * [1]: Nightly builds primarily test that underlying infrastructure to ensure that everything is working so that when PRs and pushes are done, it will work when needed. 
 * [2]: Even through each branch on a PR is tested before merging to 'master', it is still important to test when PR branches are merged to 'master' because two independent PRs that are tested at the same time can pass all of the tests independently but fail when merged together (i.e. a violation of the "additive test assumption of branches").
 
-## GitHub Actions Pull Request Testing
+## GitHub Actions Testing
 
-Automated testing of TriBITS Pull Requests is currently performed using GitHub Actions as described above.  TriBITS has implemented bidirectional links from the GitHub actions jobs to the results on CDash and from the builds on CDash back to the GitHub Actions.  The builds on CDash for a single PR testing iteration look like:
+Automated testing of TriBITS nightly builds and Pull Requests is currently performed using GitHub Actions as described above.  TriBITS has implemented bidirectional links from the GitHub actions jobs to the results on CDash and from the builds on CDash back to the GitHub Actions.  The builds on CDash for a single PR testing iteration look like:
 
 ![Single PR Iteration Builds on CDash](https://user-images.githubusercontent.com/1959736/128937317-2613b71b-e149-4c91-bc08-e8e9b167356d.png)
 
